@@ -1,0 +1,10 @@
+{
+  "posts": [
+    { "id": 1, "title": "接口测试入门", "author": "txtx01" },
+    { "id": 2, "title": "JSON Server 实践", "author": "txtx01" }
+  ],
+  "users": [
+    { "id": 1, "name": "测试用户1", "email": "test1@example.com" },
+    { "id": 2, "name": "测试用户2", "email": "test2@example.com" }
+  ]
+}
